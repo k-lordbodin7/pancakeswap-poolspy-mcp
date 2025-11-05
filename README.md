@@ -2,6 +2,10 @@
 
 An MCP server that tracks newly created liquidity pools on Pancake Swap, providing real-time data for DeFi analysts, traders, and developers.
 
+<a href="https://glama.ai/mcp/servers/@k-lordbodin7/pancakeswap-poolspy-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@k-lordbodin7/pancakeswap-poolspy-mcp/badge" alt="PancakeSwap PoolSpy Server MCP server" />
+</a>
+
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python](https://img.shields.io/badge/Python-3.10+-yellow.svg)](https://www.python.org/)
 [![smithery badge](https://smithery.ai/badge/@kukapay/pancakeswap-poolspy-mcp)](https://smithery.ai/server/@kukapay/pancakeswap-poolspy-mcp)
